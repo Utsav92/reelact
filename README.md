@@ -66,4 +66,10 @@ anything expensive runs, and every edit is a new version, so the source is never
 - **Web edits not applied**: `start.sh` reuses an existing build; run `npm run build` in `web/` first.
 
 See [docs/STATUS.md](docs/STATUS.md) for what is and is not built, [docs/MODELS.md](docs/MODELS.md) and
-[docs/BENCHMARKS.md](docs/BENCHMARKS.md). No licence has been chosen for this code yet.
+[docs/BENCHMARKS.md](docs/BENCHMARKS.md).
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). It does not cover the demo video (`docs/demo.mp4`), which is built
+from Mixkit stock footage, or the models ReelAct downloads and the WearAct adapter's external install, which have
+their own terms.
