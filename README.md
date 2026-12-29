@@ -3,6 +3,14 @@
 Local-first video editing with real model inference on Apple Silicon: select an object, describe an edit, review the
 plan, render, measure temporal stability, export. Nothing is sent to a cloud service.
 
+## Demo video
+
+[Watch the 50-second demo](docs/demo.mp4): tracking, diffusion outfit change, new background and colour grade.
+It is AI-edited. Source footage: Mixkit stock clips
+[41634](https://mixkit.co/free-stock-video/female-model-posing-captivatingly-towards-the-lens-41634/) and
+[100157](https://mixkit.co/free-stock-video/male-model-posing-100157/), under the Mixkit Stock Video Free License.
+The people shown have not endorsed this project.
+
 ## Quick start
 
     ./setup.sh            # add --models on a new machine to download weights (up to ~8 GB)
