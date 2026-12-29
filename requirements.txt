@@ -1,0 +1,13 @@
+torch==2.16.0
+torchvision==0.29.2
+transformers==5.27.1
+diffusers==0.43.0
+accelerate==1.16.0
+mlx-vlm==0.8.6
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+websockets==17.4
+opencv-python-headless
+httpx
+pytest

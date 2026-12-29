@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0a0b10;
+  --color-panel: #12141c;
+  --color-raised: #1a1d28;
+  --color-line: #282c3a;
+  --color-muted: #8a90a4;
+  --color-accent: #7c6cff;
+  --color-mint: #43d9ad;
+}
+
+html, body { background: var(--color-ink); color: #e8eaf2; font-family: ui-sans-serif, -apple-system, system-ui, sans-serif; font-size: 13px; }
+@layer components {
+  .btn { @apply rounded-md bg-raised border border-line px-2.5 py-1.5 cursor-pointer hover:border-accent disabled:opacity-40 disabled:cursor-default; }
+  .btn-accent { @apply rounded-md bg-accent px-3 py-1.5 font-medium text-white cursor-pointer disabled:opacity-40 disabled:cursor-default; }
+  .field { @apply w-full rounded-md bg-ink border border-line px-2 py-1.5 outline-none focus:border-accent; }
+  .panel { @apply rounded-xl bg-panel border border-line p-3; }
+  .title { @apply text-[11px] font-semibold uppercase tracking-widest text-muted mb-2; }
+  .chip { @apply rounded-full border border-line px-2 py-0.5 text-[10px] uppercase tracking-wide text-muted; }
+}
+input[type=range] { accent-color: var(--color-accent); width: 100%; }
